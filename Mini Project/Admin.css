@@ -1,0 +1,36 @@
+a {
+  font-family: sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #edf0f1;
+  text-decoration: none;
+}
+h1 {
+  color: white;
+  font-size: 50px;
+  padding-left: 75px;
+}
+.b {
+  background: url(Adminbg.jpg);
+  background-repeat: no-repeat;
+  background-size: 1550px 850px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 0px;
+}
+button {
+  padding: 12px 27px;
+  background-color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease 0s;
+  color: black;
+  font-size: larger;
+}
+button:hover {
+  background-color: rgba(0, 136, 169, 0.8);
+}
